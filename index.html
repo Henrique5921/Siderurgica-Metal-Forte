@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHM - Forno de Indução MetalForte</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="ihm-container">
+        <header class="ihm-header">
+            <h1>Siderúrgica MetalForte</h1>
+            <span class="badge">Forno de Indução #01</span>
+        </header>
+
+        <main class="ihm-body">
+            <div class="display-panel">
+                <p class="label">Temperatura do Revestimento Refratário</p>
+                <div class="temperature-wrapper">
+                    <span id="temp-value">0</span>
+                    <span class="unit">°C</span>
+                </div>
+                <p class="limit-warning">Risco de Explosão / Intertravamento: 1.200°C</p>
+            </div>
+
+            <div class="status-bar-container">
+                <div id="status-bar" class="status-bar"></div>
+            </div>
+        </main>
+
+        <footer class="ihm-footer">
+            <button id="btn-increase" class="btn btn-heating">Aumentar Temperatura (+100°C)</button>
+            <button id="btn-emergency" class="btn btn-emergency">Resfriamento de Emergência (Reset)</button>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
